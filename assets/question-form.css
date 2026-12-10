@@ -7,8 +7,10 @@
     border-radius:999px; background:var(--paper-raised,#fff); color:var(--ink,#193448);
     box-shadow:0 4px 24px rgba(10,35,55,.16); text-decoration:none;
     font-family:inherit; font-size:14px; font-weight:600; line-height:1.3;
-    transition:box-shadow .16s ease;
+    opacity:0; pointer-events:none; transform:translateY(12px);
+    transition:opacity .2s ease, transform .2s ease, box-shadow .16s ease;
   }
+  .question-contact.visible{opacity:1; pointer-events:auto; transform:none}
   .question-contact:focus-visible{outline:3px solid var(--amber,#2680bd); outline-offset:4px}
   .question-contact__icon{
     display:grid; place-items:center; flex:none; width:46px; height:46px;
