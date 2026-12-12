@@ -1,10 +1,2 @@
 User-agent: *
 Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-User-agent: YandexBot
-Allow: /
-
-Sitemap: https://nfc.metod-zemtsova.ru/sitemap.xml
